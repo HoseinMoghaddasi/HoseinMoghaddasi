@@ -1,41 +1,54 @@
 # Hi there, I'm Hosein Moghaddasi 👋
 
-**Senior Exploration Geophysicist | 3D Data Inversion Expert | Algorithm Designer**
+**Principal Exploration Geophysicist | Metallogeny-Driven Targeting Specialist | 3D Inversion Expert**
 
-Welcome to my GitHub profile! I bridge the gap between **Structural Geology and Applied Computational Geophysics**. With over 14 years of experience and 300+ projects across the Middle East, I specialize in extracting high-value blind targets (Porphyry, IOCG, Skarn) from both modern high-resolution surveys and legacy low-resolution data.
+With **16 years of operational mineral exploration experience**, a **geology background**, and **300+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—and reducing dry-hole risk in **Epithermal Gold (LS/IS), Porphyry Cu–Au, IOCG, Intrusion-Related, and Skarn** systems.
 
-### 🔭 What I Do
-- **3D Geophysical Inversion:** Advanced modeling of potential-field data using **SimPEG** with Sparse and L2-norm regularizations.
-- **Legacy Data Rescue:** Upcycling vintage  airborne datasets using advanced mathematical filters.
-- **Hydro-Geophysics:** Groundwater exploration in hard rocks and complex geological settings.
-- **Consulting:** Remote B2B data processing, QA/QC, and target generation for mining companies worldwide.
+---
 
-### 💻 Featured In-House Software: Geo-Response Analyzer
-I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data. 
-Instead of relying solely on standard commercial filters, the software incorporates advanced mathematical operators, including:
+## 🎯 Consulting Services & Deliverables (Remote Worldwide)
+
+- **Independent Pre-Drill Geophysical Audit:** Objective QA/QC and geological verification of existing surveys, 2D/3D models, and proposed drill targets before committing drilling budgets.
+- **Geologically Constrained 3D Inversion (SimPEG):** Physically transparent 3D magnetic susceptibility and integrated magnetic–IP/resistivity modeling honoring topography, rock properties, and structural geology.
+- **Metallogeny-Driven Drill-Hole Targeting:** Separating fertile mineralized corridors from barren intrusions and false anomalies using hydrothermal demagnetization, alteration zoning, and multi-parameter integration.
+- **Legacy Data Rescue & Blind Target Recovery:** Upcycling vintage airborne and ground magnetic datasets under alluvial cover using advanced wavelet and potential-field filters.
+- **Hydro-Geophysics:** Groundwater exploration in hard-rock and structurally complex terrains.
+
+## 🚨 When Exploration Teams Bring Me In
+
+- When strong IP or high-resistivity anomalies have drilled barren and teams need to separate fertile feeders from fresh intrusions before the next rig move.
+- When concealed porphyry, epithermal, or IOCG targets sit beneath non-magnetic alluvial cover and simple 2D magnetic lows are misleading.
+- When mining companies or junior explorers need an independent, geology-first technical review of contractor deliverables prior to drilling.
+
+## 📚 Technical Articles & Series
+
+- **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** A technical series and case-study hub integrating ore deposit geology, hydrothermal alteration, and geophysical targeting.
+- **Issue #2:** **[Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)** *(Southeast Asia epithermal gold & Tethyan Belt porphyry case studies)*
+
+## 💻 Featured In-House Software: Geo-Response Analyzer
+
+I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data. Instead of relying solely on standard commercial filters, the software incorporates advanced mathematical operators, including:
+
 - **Wavelet Transforms:** Continuous Mexican Hat and First-order Poisson Wavelets for depth-specific anomaly isolation.
 - **Advanced Derivatives:** Fractional Vertical Derivatives and Analytic Signal on Wavelet bases.
 - **Structural Mapping:** Derivative of Gaussian (DoG-X, DoG-Y) for directional fault and lineament detection.
 - **Workflow:** Direct processing of GRD files with automated KMZ exports for seamless Google Earth integration.
 
-### 🛠️ Core Expertise & Tools
-**Geophysical & Spatial Software:**
-`Geosoft Oasis Montaj` | `ParaView` | `SimPEG` | `RES2DINV` | `RES3DINV` | `Surfer` | `ArcGIS`
+## 🛠️ Core Expertise & Tools
 
-**Methodologies:**
-`3D Inversion` | `Potential-Field Filtering` | `Electrical Resistivity Tomography (ERT)` | `IP/Rs` 
+- **Geophysical & Spatial Software:** Geosoft Oasis Montaj | ParaView | SimPEG | RES2DINV | RES3DINV | Surfer | ArcGIS
+- **Methodologies:** Geologically Constrained 3D Inversion | Hydrothermal Demagnetization Analysis | Potential-Field Filtering | Electrical Resistivity Tomography (ERT) | IP/Resistivity
 
-### 📺 Case Studies & Content
-* 🎥 **Watch how my custom Wavelet algorithm found active mines in 50-year-old data:**
+## 📺 Case Studies & Content
 
-[![Watch the video](https://img.youtube.com/vi/L1-aK1-iQcA/maxresdefault.jpg)](https://www.youtube.com/watch?v=L1-aK1-iQcA)
+- 🎥 [Watch how my custom Wavelet algorithm found active mines in 50-year-old data](https://www.youtube.com/watch?v=L1-aK1-iQcA)
 
-### 📚 Technical Articles & Series
-- **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** A technical series bridging ore deposit geology, hydrothermal alteration, and geophysical exploration targeting.
-- **Issue #2:** [Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)
-### 📫 Let's Connect
+## 📫 Let's Connect (B2B Consulting & Technical Inquiries)
+
+Available for remote geophysical consulting, pre-drill data audits, and 3D inversion projects worldwide.
+
+- **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi-6b384655/)
-- **Email:** Moghaddasihosein@yahoo.com
-[Download Resume (PDF)](./HOSEIN%20MOGHADDASI%20RESUME.pdf)
----
+- **Resume (PDF):** [Download Full Resume](https://github.com/HoseinMoghaddasi/HoseinMoghaddasi/blob/main/HOSEIN%20MOGHADDASI%20RESUME.pdf)
+
 *“Geophysics without geological understanding is just a painting. I turn data into drill-ready geological realities.”*
