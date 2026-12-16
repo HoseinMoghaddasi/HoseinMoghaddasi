@@ -29,6 +29,10 @@ Instead of relying solely on standard commercial filters, the software incorpora
 * 🎥 **Watch how my custom Wavelet algorithm found active mines in 50-year-old data:**
 
 [![Watch the video](https://img.youtube.com/vi/L1-aK1-iQcA/maxresdefault.jpg)](https://www.youtube.com/watch?v=L1-aK1-iQcA)
+
+### 📚 Technical Articles & Series
+- **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** A technical series bridging ore deposit geology, hydrothermal alteration, and geophysical exploration targeting.
+- **Issue #2:** [Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)
 ### 📫 Let's Connect
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi-6b384655/)
 - **Email:** Moghaddasihosein@yahoo.com
