@@ -2,7 +2,7 @@
 
 **Principal Exploration Geophysicist | Metallogeny-Driven Targeting Specialist | 3D Inversion Expert**
 
-With **16 years of operational mineral exploration experience**, a **geology background**, and **300+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—and reducing dry-hole risk in **Epithermal Gold (LS/IS), Porphyry Cu–Au, IOCG, Intrusion-Related, and Skarn** systems.
+With **16 years of operational mineral exploration experience**, a **geology background**, and **250+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—and reducing dry-hole risk in **Epithermal Gold (LS/IS), Porphyry Cu–Au, IOCG, Intrusion-Related, and Skarn** systems.
 
 ---
 
@@ -11,6 +11,7 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 - **Independent Pre-Drill Geophysical Audit:** Objective QA/QC and geological verification of existing surveys, 2D/3D models, and proposed drill targets before committing drilling budgets.
 - **Geologically Constrained 3D Inversion (SimPEG):** Physically transparent 3D magnetic susceptibility and integrated magnetic–IP/resistivity modeling honoring topography, rock properties, and structural geology.
 - **Metallogeny-Driven Drill-Hole Targeting:** Separating fertile mineralized corridors from barren intrusions and false anomalies using hydrothermal demagnetization, alteration zoning, and multi-parameter integration.
+- **Equatorial & Low-Latitude Magnetic Targeting:** Overcoming low-inclination RTP instability and suppressed N–S structures via RTE, Analytic Signal/Tilt Derivative screening, and geologically constrained 3D inversion directly in the true geomagnetic field (I, D).
 - **Legacy Data Rescue & Blind Target Recovery:** Upcycling vintage airborne and ground magnetic datasets under alluvial cover using advanced wavelet and potential-field filters.
 - **Hydro-Geophysics:** Groundwater exploration in hard-rock and structurally complex terrains.
 
@@ -22,14 +23,15 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 
 ## 📚 Technical Articles & Series
 
-- **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** A technical series and case-study hub integrating ore deposit geology, hydrothermal alteration, and geophysical targeting.
+- **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)** (Zenodo Concept DOI: [10.5281/zenodo.25279638](https://doi.org/10.5281/zenodo.25279638)): A technical series and case-study hub integrating ore deposit geology, hydrothermal alteration, and geophysical targeting.
+- **Issue #1:** **[Beyond the 30 ms Red Blob](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-01-high-ip-barren-drilling)**
 - **Issue #2:** **[Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)** *(Southeast Asia epithermal gold & Tethyan Belt porphyry case studies)*
 
 ## 💻 Featured In-House Software: Geo-Response Analyzer
 
 I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data. Instead of relying solely on standard commercial filters, the software incorporates advanced mathematical operators, including:
 
-- **Wavelet Transforms:** Continuous Mexican Hat and First-order Poisson Wavelets for depth-specific anomaly isolation.
+- **Wavelet Transforms:** Continuous Mexican Hat and Order 1 & 2 Poisson Wavelets, and Poisson Tilt Angle for depth-specific anomaly isolation.
 - **Advanced Derivatives:** Fractional Vertical Derivatives and Analytic Signal on Wavelet bases.
 - **Structural Mapping:** Derivative of Gaussian (DoG-X, DoG-Y) for directional fault and lineament detection.
 - **Workflow:** Direct processing of GRD files with automated KMZ exports for seamless Google Earth integration.
@@ -48,7 +50,8 @@ I designed and developed **Geo-Response Analyzer**, a specialized geophysical pr
 Available for remote geophysical consulting, pre-drill data audits, and 3D inversion projects worldwide.
 
 - **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
-- **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi-6b384655/)
+- **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)
+- **ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)
 - **Resume (PDF):** [Download Full Resume](https://github.com/HoseinMoghaddasi/HoseinMoghaddasi/blob/main/HOSEIN%20MOGHADDASI%20RESUME.pdf)
 
-*“Geophysics without geological understanding is just a painting. I turn data into drill-ready geological realities.”*
+*"Geophysics without geological understanding is just a painting. I turn data into drill-ready geological realities."*
