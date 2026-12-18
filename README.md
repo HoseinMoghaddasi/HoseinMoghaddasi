@@ -2,7 +2,7 @@
 
 **Principal Exploration Geophysicist | Metallogeny-Driven Targeting Specialist | 3D Inversion Expert | International Technical Trainer**
 
-With **16+ years of operational mineral exploration experience**, a **geology background**, and **250+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (Co-Founder, JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—reducing dry-hole risk in **Porphyry Cu–Au–Mo, Epithermal Gold (LS/IS/HS), IOCG, Reduced Intrusion-Related Gold (RIRGS), and Skarn** systems.
+With **16+ years of operational mineral exploration experience**, a **geology background**, and **200+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (Co-Founder, JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—reducing dry-hole risk in **Porphyry Cu–Au–Mo, Epithermal Gold (LS/IS/HS), IOCG, Reduced Intrusion-Related Gold (RIRGS), and Skarn** systems.
 
 ## Consulting Services & Deliverables (Remote & On-Site Worldwide)
 
@@ -68,5 +68,6 @@ Available for remote geophysical consulting, pre-drill data audits, 3D inversion
 - **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)
 - **ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)
+- **Resume:** [Download Full Resume (DOCX)](https://github.com/HoseinMoghaddasi/HoseinMoghaddasi/blob/main/Hosein_Moghaddasi_Principal_Resume.docx)
 
 *"Geophysics without geological understanding is just a painting. I turn data into drill-ready geological realities."*
