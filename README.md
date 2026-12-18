@@ -11,7 +11,7 @@ With **16+ years of operational mineral exploration experience**, a **geology ba
 - **Metallogeny-Driven Drill-Hole Targeting:** Separating fertile mineralized corridors from barren intrusions and false anomalies using hydrothermal demagnetization, alteration zoning, and multi-parameter integration.
 - **Survey Design Optimization & Contractor QA/QC:** Optimizing UAV/ground magnetic and IP/Resistivity survey geometry (flight height, line spacing, electrode arrays), diurnal/leveling QA/QC, and drill-hole collar/azimuth/dip targeting.
 - **Equatorial & Low-Latitude Magnetic Targeting:** Overcoming low-inclination RTP instability and suppressed N–S structures via RTE, Analytic Signal/Tilt Derivative screening, and geologically constrained 3D inversion directly in the true geomagnetic field (I, D).
-- **Legacy Data Rescue & Blind Target Recovery:** Upcycling vintage airborne and ground magnetic datasets under alluvial cover using advanced wavelet and potential-field filters.
+- **Legacy Data Rescue & Multi-Method Reprocessing:** Reprocessing and upcycling vintage or third-party geophysical datasets—including airborne/ground **magnetics** (wavelet and potential-field filtering under cover) as well as **3D modeling, inversion, and interpretation of legacy 1D/2D electrical (VES, multi-line 2D IP/Resistivity) and electromagnetic (EM) data**—to recover overlooked blind targets.
 - **Corporate Technical Training & Executive Masterclasses:** In-house and online technical workshops on integrating exploration geology with magnetics, IP/Resistivity, and drill-hole targeting for mining teams and consultancies.
 - **Hydro-Geophysics:** Groundwater exploration in hard-rock and structurally complex terrains.
 
