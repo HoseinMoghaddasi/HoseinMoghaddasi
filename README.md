@@ -1,67 +1,72 @@
 # Hosein Moghaddasi
 
-**Principal Exploration Geophysicist | Metallogeny-Driven Targeting Specialist | 3D Inversion Expert**
+**Principal Exploration Geophysicist | Metallogeny-Driven Targeting Specialist | 3D Inversion Expert | International Technical Trainer**
 
-With **16 years of operational mineral exploration experience**, a **geology background**, and **250+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—and reducing dry-hole risk in **Epithermal Gold (LS/IS), Porphyry Cu–Au, IOCG, Intrusion-Related, and Skarn** systems.
+With **16+ years of operational mineral exploration experience**, a **geology background**, and **250+ projects** across the Middle East, Tethyan Metallogenic Belt, and Southeast Asia, I bridge the gap between **ore deposit geology, hydrothermal alteration, and applied computational geophysics** (Co-Founder, JK Geoscience Partners). My work focuses on turning complex magnetic, IP/Resistivity, and gravity datasets into **drill-ready geological realities**—reducing dry-hole risk in **Porphyry Cu–Au–Mo, Epithermal Gold (LS/IS/HS), IOCG, Reduced Intrusion-Related Gold (RIRGS), and Skarn** systems.
 
----
-
-## Consulting Services & Deliverables (Remote Worldwide)
+## Consulting Services & Deliverables (Remote & On-Site Worldwide)
 
 - **Independent Pre-Drill Geophysical Audit:** Objective QA/QC and geological verification of existing surveys, 2D/3D models, and proposed drill targets before committing drilling budgets.
-- **Geologically Constrained 3D Inversion (SimPEG):** Physically transparent 3D magnetic susceptibility and integrated magnetic–IP/resistivity modeling honoring topography, rock properties, and structural geology.
+- **Geologically Constrained 3D Inversion (SimPEG):** Physically transparent 3D magnetic susceptibility and integrated magnetic–IP/resistivity modeling honoring topography, rock properties, and structural geology, delivered as **3D VTU/DXF meshes calibrated for Leapfrog Geo and ParaView**.
 - **Metallogeny-Driven Drill-Hole Targeting:** Separating fertile mineralized corridors from barren intrusions and false anomalies using hydrothermal demagnetization, alteration zoning, and multi-parameter integration.
+- **Survey Design Optimization & Contractor QA/QC:** Optimizing UAV/ground magnetic and IP/Resistivity survey geometry (flight height, line spacing, electrode arrays), diurnal/leveling QA/QC, and drill-hole collar/azimuth/dip targeting.
 - **Equatorial & Low-Latitude Magnetic Targeting:** Overcoming low-inclination RTP instability and suppressed N–S structures via RTE, Analytic Signal/Tilt Derivative screening, and geologically constrained 3D inversion directly in the true geomagnetic field (I, D).
 - **Legacy Data Rescue & Blind Target Recovery:** Upcycling vintage airborne and ground magnetic datasets under alluvial cover using advanced wavelet and potential-field filters.
+- **Corporate Technical Training & Executive Masterclasses:** In-house and online technical workshops on integrating exploration geology with magnetics, IP/Resistivity, and drill-hole targeting for mining teams and consultancies.
 - **Hydro-Geophysics:** Groundwater exploration in hard-rock and structurally complex terrains.
 
 ## When Exploration Teams Bring Me In
 
 - When strong IP or high-resistivity anomalies have drilled barren and teams need to separate fertile feeders from fresh intrusions before the next rig move.
-- When concealed porphyry, epithermal, or IOCG targets sit beneath non-magnetic alluvial cover and simple 2D magnetic lows are misleading.
-- When mining companies or junior explorers need an independent, geology-first technical review of contractor deliverables prior to drilling.
+- When concealed porphyry, epithermal, RIRGS, or IOCG targets sit beneath non-magnetic alluvial cover and simple 2D magnetic lows are misleading.
+- When mining companies or junior explorers need an independent, geology-first technical review of contractor deliverables or survey design prior to drilling.
 
-## Technical Articles & Series
+## Open-Source SimPEG & Geophysical Workflows
 
-- **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)** (Zenodo Concept DOI: [10.5281/zenodo.25279638](https://doi.org/10.5281/zenodo.25279638)): A technical series and case-study hub integrating ore deposit geology, hydrothermal alteration, and geophysical targeting.
-- **Issue #1:** **[Beyond the 30 ms Red Blob](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-01-high-ip-barren-drilling)**
-- **Issue #2:** **[Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)** *(Southeast Asia epithermal gold & Tethyan Belt porphyry case studies)*
-- **[Technical Note #1: From Magnetic Lows to Tin Exploration (Reduced S-Type Ilmenite-Series Granitoids & Regional TMI Lows)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)**
-- **[Technical Note #2: UAV Altitude in Gold & Base Metal Exploration](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** 3D forward modeling of how 3 m, 20 m, and 100 m flight clearances control narrow magnetite-destructive alteration targeting.
-- **[Technical Note #3: A Precision Ground Magnetic Workflow for Epithermal Gold (LS & IS)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Field-calibrated Analytic Signal + Tilt Angle (TDR) framework separating gold-bearing alteration corridors from sedimentary decoys.
-- **[Technical Note #4: Why Explorationists Drill the Wrong Hills](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Two drill-tested Tethyan Belt benchmarks linking hydrothermal demagnetisation, erosional valleys, plant-site condemnation, and blind discovery under alluvial cover.
-- **[Technical Note #5: The Geophysics Diagnostic (Part 1) — Limits of 1D & 2D Models in a 3D Earth](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Why 2D profiles create "sideways ghosts" and how multi-line 2D IP/Resistivity data can be inverted in true 3D with SimPEG.
-- **[Technical Note #6: Hidden Gold at the Margins – Why Standard RTP Magnetic Maps Miss Alteration Zones](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Using Higher-Order Poisson Wavelets to unmask shallow demagnetized alteration corridors hidden beneath deep intrusive magnetic roots.
-- **[Technical Note #7: From Pure Geophysics to Geological Reality – Enhancing Drill Targeting in Porphyry Systems](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Integrating a tuned Poisson Wavelet with the Analytic Signal (AS on Poisson Base) to isolate near-surface potassic cores, phyllic/argillic halos, and peripheral hornfelsic margins aligned with surface Cu–Au geochemistry.
-- **[Technical Note #8: A Mathematically Convergent 3D Inversion Does Not Always Mean a Geological Success](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** End-to-end 3D magnetic inversion workflow in SimPEG (v0.25.2) coupling aeromagnetically anchored detrending, interactive Jupyter QC, Tikhonov/IRLS regularization diagnostics, and active-topography susceptibility targeting across >285,000 subsurface cells.
-- **[Technical Note #9: Rescuing Legacy Magnetic Data – Uncovering Blind Targets Under Alluvial Cover Using Wavelet Transforms](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Combining a Continuous Mexican Hat Wavelet Transform with the Analytic Signal in Python (*Geo-Response Analyzer*) to recover active open-pit mine footprints and concealed blind targets beneath thick alluvial cover from 50-year-old legacy airborne magnetic data (500 m altitude, 7.5 km line spacing).
-- **[Extracting 3D Realities from 1D Soundings (VES to 3D SimPEG Workflow + Code)](https://github.com/HoseinMoghaddasi/1d-ves-to-3d-simpeg-inversion):** Upcycling legacy multi-azimuth 1D VES soundings into drill-validated 3D resistivity models on an Octree mesh with Huber data reweighting.
+| Repository | Focus Area | Key Deliverables |
+| :--- | :--- | :--- |
+| **[Detrending_simpeg-magnetic-inversion-workflow](https://github.com/HoseinMoghaddasi/Detrending_simpeg-magnetic-inversion-workflow)** | 3D Magnetic Inversion | Aeromagnetically constrained regional–residual detrending and SimPEG IRLS 3D susceptibility inversion workflow |
+| **[1d-ves-to-3d-simpeg-inversion](https://github.com/HoseinMoghaddasi/1d-ves-to-3d-simpeg-inversion)** | 3D Electrical Modeling | Upcycling legacy multi-azimuth 1D VES soundings into drill-validated 3D resistivity models on SimPEG Octree meshes |
+| **[legacy-airborne-mag-processing](https://github.com/HoseinMoghaddasi/legacy-airborne-mag-processing)** | Legacy Airborne Magnetics | Processing, leveling QA/QC, and potential-field enhancement workflows for vintage regional magnetic surveys |
+
+## Metallogeny-Driven Geophysics Series & Technical Notes
+
+Hub Repository: **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)** (Zenodo Concept DOI: `10.5281/zenodo.25279638`)
+
+| # | Title | Exploration Focus | Direct Link |
+| :--- | :--- | :--- | :--- |
+| **Issue #1** | Beyond the 30 ms Red Blob | High IP / Barren Drilling | [Read Issue #1](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-01-high-ip-barren-drilling) |
+| **Issue #2** | Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie | Epithermal Au & Porphyry Cu–Au | [Read Issue #2](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization) |
+| **Note #1** | From Magnetic Lows to Tin Exploration | Reduced S-Type Ilmenite Granitoids | [Read Note #1](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/01-from-magnetic-lows-to-tin-exploration.md) |
+| **Note #2** | UAV Altitude in Gold & Base Metal Exploration | 3D Flight-Height Modeling (3 m, 20 m, 100 m) | [Read Note #2](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/02-uav-flight-altitude-magnetic-targeting.md) |
+| **Note #3** | A Precision Ground Magnetic Workflow for Epithermal Gold (LS & IS) | Analytic Signal + Tilt Derivative (TDR) | [Read Note #3](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/03-epithermal-gold-ground-magnetic-workflow.md) |
+| **Note #4** | Why Explorationists Drill the Wrong Hills | Hydrothermal Demagnetisation & Covered Targets | [Read Note #4](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/04-hydrothermal-demagnetisation-carves-valleys.md) |
+| **Note #5** | The Geophysics Diagnostic (Part 1): Limits of 1D & 2D Models in a 3D Earth | 2D Off-Line Trap & 3D IP Inversion | [Read Note #5](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/05-limits-of-1d-2d-models-in-3d-earth.md) |
+| **Note #6** | Hidden Gold at the Margins: Why Standard RTP Magnetic Maps Miss Alteration Zones | Higher-Order Poisson Wavelets (Orders 1 & 2) | [Read Note #6](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/06-hidden-gold-at-the-margins-poisson-wavelets.md) |
+| **Note #7** | From Pure Geophysics to Geological Reality: Enhancing Drill Targeting in Porphyry Systems | Poisson Wavelet + Analytic Signal & Cu–Au Geochemistry | [Read Note #7](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/07-porphyry-drill-targeting-poisson-wavelet-analytic-signal.md) |
+| **Note #8** | A Mathematically Convergent 3D Inversion Does Not Always Mean a Geological Success | SimPEG IRLS 3D Inversion & Interactive QC | [Read Note #8](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/08-convergent-3d-inversion-vs-geological-success-simpeg.md) |
+| **Note #9** | Rescuing Legacy Magnetic Data: Uncovering Blind Targets Under Alluvial Cover | Mexican Hat Wavelet + Analytic Signal (7.5 km Legacy Data) | [Read Note #9](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/blob/main/technical-notes/09-rescuing-legacy-magnetic-data-wavelet-transforms.md) |
 
 ## Featured In-House Software: Geo-Response Analyzer
 
-I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data. Instead of relying solely on standard commercial filters, the software incorporates advanced mathematical operators, including:
+I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data:
 
-- **Wavelet Transforms:** Continuous Mexican Hat and Order 1 & 2 Poisson Wavelets, and Poisson Tilt Angle for depth-specific anomaly isolation.
-- **Advanced Derivatives:** Fractional Vertical Derivatives and Analytic Signal on Wavelet bases.
+- **Wavelet Transforms:** Continuous Mexican Hat, Order 1 & 2 Poisson Wavelets, and Poisson Tilt Angle for depth-specific anomaly isolation.
+- **Advanced Derivatives:** Fractional Vertical Derivatives and Analytic Signal on Wavelet bases (`AS on Poisson Base`).
 - **Structural Mapping:** Derivative of Gaussian (DoG-X, DoG-Y) for directional fault and lineament detection.
-- **Workflow:** Direct processing of GRD files with automated KMZ exports for seamless Google Earth integration.
+- **Workflow & Demo:** Direct GRD processing with automated KMZ export for Google Earth validation — [watch the 3-minute case study walkthrough on YouTube](https://www.youtube.com/watch?v=L1-aK1-iQcA).
 
 ## Core Expertise & Tools
 
-- **Geophysical & Spatial Software:** Geosoft Oasis Montaj | ParaView | SimPEG | RES2DINV | RES3DINV | Surfer | ArcGIS
-- **Methodologies:** Geologically Constrained 3D Inversion | Hydrothermal Demagnetization Analysis | Potential-Field Filtering | Electrical Resistivity Tomography (ERT) | IP/Resistivity
+- **Geophysical & Spatial Software:** Geosoft Oasis Montaj | SimPEG | ParaView (Leapfrog Geo VTU/DXF exports) | RES2DINV | RES3DINV | Surfer | ArcGIS Pro
+- **Methodologies:** Geologically Constrained 3D Inversion | Hydrothermal Demagnetization Analysis | Potential-Field & Wavelet Filtering | Electrical Resistivity Tomography (ERT) | IP/Resistivity | Survey Design & Contractor QA/QC
 
-## Case Studies & Content
+## Let's Connect (B2B Consulting, Audits & Corporate Training)
 
-- [Watch how my custom Wavelet algorithm found active mines in 50-year-old data](https://www.youtube.com/watch?v=L1-aK1-iQcA)
-
-## Let's Connect (B2B Consulting & Technical Inquiries)
-
-Available for remote geophysical consulting, pre-drill data audits, and 3D inversion projects worldwide.
+Available for remote geophysical consulting, pre-drill data audits, 3D inversion modeling, and executive technical masterclasses worldwide.
 
 - **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)
 - **ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)
-- **Resume (PDF):** [Download Full Resume](https://github.com/HoseinMoghaddasi/HoseinMoghaddasi/blob/main/HOSEIN%20MOGHADDASI%20RESUME.pdf)
 
 *"Geophysics without geological understanding is just a painting. I turn data into drill-ready geological realities."*
