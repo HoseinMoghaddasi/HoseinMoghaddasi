@@ -1,4 +1,4 @@
-# Hi there, I'm Hosein Moghaddasi 👋
+# Hosein Moghaddasi
 
 **Principal Exploration Geophysicist | Metallogeny-Driven Targeting Specialist | 3D Inversion Expert**
 
@@ -6,7 +6,7 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 
 ---
 
-## 🎯 Consulting Services & Deliverables (Remote Worldwide)
+## Consulting Services & Deliverables (Remote Worldwide)
 
 - **Independent Pre-Drill Geophysical Audit:** Objective QA/QC and geological verification of existing surveys, 2D/3D models, and proposed drill targets before committing drilling budgets.
 - **Geologically Constrained 3D Inversion (SimPEG):** Physically transparent 3D magnetic susceptibility and integrated magnetic–IP/resistivity modeling honoring topography, rock properties, and structural geology.
@@ -15,13 +15,13 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 - **Legacy Data Rescue & Blind Target Recovery:** Upcycling vintage airborne and ground magnetic datasets under alluvial cover using advanced wavelet and potential-field filters.
 - **Hydro-Geophysics:** Groundwater exploration in hard-rock and structurally complex terrains.
 
-## 🚨 When Exploration Teams Bring Me In
+## When Exploration Teams Bring Me In
 
 - When strong IP or high-resistivity anomalies have drilled barren and teams need to separate fertile feeders from fresh intrusions before the next rig move.
 - When concealed porphyry, epithermal, or IOCG targets sit beneath non-magnetic alluvial cover and simple 2D magnetic lows are misleading.
 - When mining companies or junior explorers need an independent, geology-first technical review of contractor deliverables prior to drilling.
 
-## 📚 Technical Articles & Series
+## Technical Articles & Series
 
 - **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)** (Zenodo Concept DOI: [10.5281/zenodo.25279638](https://doi.org/10.5281/zenodo.25279638)): A technical series and case-study hub integrating ore deposit geology, hydrothermal alteration, and geophysical targeting.
 - **Issue #1:** **[Beyond the 30 ms Red Blob](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-01-high-ip-barren-drilling)**
@@ -30,7 +30,8 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 - **[Technical Note #2: UAV Altitude in Gold & Base Metal Exploration](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** 3D forward modeling of how 3 m, 20 m, and 100 m flight clearances control narrow magnetite-destructive alteration targeting.
 - **[Technical Note #3: A Precision Ground Magnetic Workflow for Epithermal Gold (LS & IS)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Field-calibrated Analytic Signal + Tilt Angle (TDR) framework separating gold-bearing alteration corridors from sedimentary decoys.
 - **[Extracting 3D Realities from 1D Soundings (VES to 3D SimPEG Workflow + Code)](https://github.com/HoseinMoghaddasi/1d-ves-to-3d-simpeg-inversion):** Upcycling legacy multi-azimuth 1D VES soundings into drill-validated 3D resistivity models on an Octree mesh with Huber data reweighting.
-## 💻 Featured In-House Software: Geo-Response Analyzer
+
+## Featured In-House Software: Geo-Response Analyzer
 
 I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data. Instead of relying solely on standard commercial filters, the software incorporates advanced mathematical operators, including:
 
@@ -39,16 +40,16 @@ I designed and developed **Geo-Response Analyzer**, a specialized geophysical pr
 - **Structural Mapping:** Derivative of Gaussian (DoG-X, DoG-Y) for directional fault and lineament detection.
 - **Workflow:** Direct processing of GRD files with automated KMZ exports for seamless Google Earth integration.
 
-## 🛠️ Core Expertise & Tools
+## Core Expertise & Tools
 
 - **Geophysical & Spatial Software:** Geosoft Oasis Montaj | ParaView | SimPEG | RES2DINV | RES3DINV | Surfer | ArcGIS
 - **Methodologies:** Geologically Constrained 3D Inversion | Hydrothermal Demagnetization Analysis | Potential-Field Filtering | Electrical Resistivity Tomography (ERT) | IP/Resistivity
 
-## 📺 Case Studies & Content
+## Case Studies & Content
 
-- 🎥 [Watch how my custom Wavelet algorithm found active mines in 50-year-old data](https://www.youtube.com/watch?v=L1-aK1-iQcA)
+- [Watch how my custom Wavelet algorithm found active mines in 50-year-old data](https://www.youtube.com/watch?v=L1-aK1-iQcA)
 
-## 📫 Let's Connect (B2B Consulting & Technical Inquiries)
+## Let's Connect (B2B Consulting & Technical Inquiries)
 
 Available for remote geophysical consulting, pre-drill data audits, and 3D inversion projects worldwide.
 
