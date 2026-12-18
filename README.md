@@ -28,6 +28,7 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 - **Issue #2:** **[Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)** *(Southeast Asia epithermal gold & Tethyan Belt porphyry case studies)*
 - **[Technical Note #1: From Magnetic Lows to Tin Exploration (Reduced S-Type Ilmenite-Series Granitoids & Regional TMI Lows)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)**
 - **[Technical Note #2: UAV Altitude in Gold & Base Metal Exploration](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** 3D forward modeling of how 3 m, 20 m, and 100 m flight clearances control narrow magnetite-destructive alteration targeting.
+- **[Technical Note #3: A Precision Ground Magnetic Workflow for Epithermal Gold (LS & IS)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics):** Field-calibrated Analytic Signal + Tilt Angle (TDR) framework separating gold-bearing alteration corridors from sedimentary decoys.
 - **[Extracting 3D Realities from 1D Soundings (VES to 3D SimPEG Workflow + Code)](https://github.com/HoseinMoghaddasi/1d-ves-to-3d-simpeg-inversion):** Upcycling legacy multi-azimuth 1D VES soundings into drill-validated 3D resistivity models on an Octree mesh with Huber data reweighting.
 ## 💻 Featured In-House Software: Geo-Response Analyzer
 
