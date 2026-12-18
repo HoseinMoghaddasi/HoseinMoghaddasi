@@ -27,7 +27,7 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 - **Issue #1:** **[Beyond the 30 ms Red Blob](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-01-high-ip-barren-drilling)**
 - **Issue #2:** **[Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)** *(Southeast Asia epithermal gold & Tethyan Belt porphyry case studies)*
 - **[Technical Note #1: From Magnetic Lows to Tin Exploration (Reduced S-Type Ilmenite-Series Granitoids & Regional TMI Lows)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)**
-
+- **[Extracting 3D Realities from 1D Soundings (VES to 3D SimPEG Workflow + Code)](https://github.com/HoseinMoghaddasi/1d-ves-to-3d-simpeg-inversion):** Upcycling legacy multi-azimuth 1D VES soundings into drill-validated 3D resistivity models on an Octree mesh with Huber data reweighting.
 ## 💻 Featured In-House Software: Geo-Response Analyzer
 
 I designed and developed **Geo-Response Analyzer**, a specialized geophysical processing GUI built to push the limits of anomaly detection in magnetic and gravity data. Instead of relying solely on standard commercial filters, the software incorporates advanced mathematical operators, including:
