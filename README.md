@@ -26,6 +26,7 @@ With **16 years of operational mineral exploration experience**, a **geology bac
 - **[Metallogeny-Driven Geophysics](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)** (Zenodo Concept DOI: [10.5281/zenodo.25279638](https://doi.org/10.5281/zenodo.25279638)): A technical series and case-study hub integrating ore deposit geology, hydrothermal alteration, and geophysical targeting.
 - **Issue #1:** **[Beyond the 30 ms Red Blob](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-01-high-ip-barren-drilling)**
 - **Issue #2:** **[Same IP. Same Resistivity. Zero Gold: Why Demagnetization Breaks the Tie](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics/tree/main/issue-02-hydrothermal-demagnetization)** *(Southeast Asia epithermal gold & Tethyan Belt porphyry case studies)*
+- **[Technical Note #1: From Magnetic Lows to Tin Exploration (Reduced S-Type Ilmenite-Series Granitoids & Regional TMI Lows)](https://github.com/HoseinMoghaddasi/metallogeny-driven-geophysics)**
 
 ## 💻 Featured In-House Software: Geo-Response Analyzer
 
