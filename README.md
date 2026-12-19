@@ -63,7 +63,7 @@ I designed and developed **Geo-Response Analyzer**, a specialized geophysical pr
 
 ## Let's Connect (B2B Consulting, Audits & Corporate Training)
 
-Available for remote geophysical consulting, pre-drill data audits, 3D inversion modeling, and executive technical masterclasses worldwide.
+Available for remote geophysical consulting, pre-drill data audits, 3D inversion modeling, and executive technical masterclasses worldwide. **Available for Remote & International Consulting** — custom proposals are provided following project scope review.
 
 - **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)
