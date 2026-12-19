@@ -66,8 +66,9 @@ I designed and developed **Geo-Response Analyzer**, a specialized geophysical pr
 Available for remote geophysical consulting, pre-drill data audits, 3D inversion modeling, and executive technical masterclasses worldwide. **Available for Remote & International Consulting** — custom proposals are provided following project scope review.
 
 - **Email:** [moghaddasihosein64@gmail.com](mailto:moghaddasihosein64@gmail.com)
+- **Website:** [https://hoseinmoghaddasi.github.io](https://hoseinmoghaddasi.github.io)
 - **LinkedIn:** [Hosein Moghaddasi](https://www.linkedin.com/in/hosein-moghaddasi/)
 - **ORCID:** [0009-0008-0943-3407](https://orcid.org/0009-0008-0943-3407)
-- **Resume:** [Download Full Resume (DOCX)](https://github.com/HoseinMoghaddasi/HoseinMoghaddasi/blob/main/Hosein_Moghaddasi_Principal_Resume.docx)
+- **Resume:** [Download Full Resume (PDF)](https://github.com/HoseinMoghaddasi/HoseinMoghaddasi/blob/main/Hosein_Moghaddasi_Principal_Resume.pdf)
 
 *"Geophysics without geological understanding is just a painting. I turn data into drill-ready geological realities."*
